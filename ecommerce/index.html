@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneaker Street | Premium Footwear</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#0a0a0a] text-white overflow-x-hidden font-['Space_Grotesk']">
+
+    <!-- Header / Navbar -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-8 py-6 backdrop-blur-md bg-black/20 border-b border-white/5">
+        <div class="text-2xl font-bold tracking-tighter">SNEAKER <span class="text-blue-500">STREET</span></div>
+        <div class="hidden md:flex space-x-12 text-sm font-medium uppercase tracking-widest">
+            <a href="#" class="hover:text-blue-500 transition-colors">Shop</a>
+            <a href="#" class="hover:text-blue-500 transition-colors">Drops</a>
+            <a href="#" class="hover:text-blue-500 transition-colors">About</a>
+            <a href="#" class="hover:text-blue-500 transition-colors">Connect</a>
+        </div>
+        <div class="flex items-center space-x-6">
+            <button id="cartBtn" class="relative group">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 group-hover:text-blue-500 transition-colors"
+                    fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                </svg>
+                <span
+                    class="absolute -top-2 -right-2 bg-blue-500 text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+            </button>
+            <button class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Shopping Cart Overlay -->
+    <div id="cartDrawer"
+        class="fixed top-0 right-0 h-full w-full md:w-96 bg-[#111] z-[100] translate-x-full transition-transform duration-500 ease-in-out border-l border-white/10 p-8 shadow-2xl">
+        <div class="flex justify-between items-center mb-12">
+            <h2 class="text-3xl font-bold tracking-tighter">Your Bag</h2>
+            <button id="closeCart" class="p-2 hover:bg-white/5 rounded-full transition-colors">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-neutral-400" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        <div id="cartItems" class="flex flex-col space-y-8 flex-grow overflow-y-auto">
+            <p class="text-neutral-500 font-medium italic">Empty like a desert...</p>
+        </div>
+        <div class="mt-auto pt-8 border-t border-white/5">
+            <div class="flex justify-between items-center mb-6 text-xl font-bold">
+                <span>Total</span>
+                <span class="text-blue-500">$0.00</span>
+            </div>
+            <button
+                class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-5 rounded-xl transition-all shadow-lg shadow-blue-500/20 active:scale-[0.98]">
+                CHECKOUT NOW
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="relative min-h-screen flex items-center px-8 pt-20 overflow-hidden">
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-blue-500/10 rounded-full blur-[140px] pointer-events-none">
+            </div>
+
+            <div class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+                <div class="hero-content">
+                    <h1 class="text-7xl md:text-9xl font-bold tracking-[ -0.05em] leading-[0.9] mb-8">
+                        WALK THE <br>
+                        <span class="text-outline text-transparent stroke-blue-500"
+                            style="-webkit-text-stroke: 1px rgba(59, 130, 246, 0.5);">FUTURE</span>
+                    </h1>
+                    <p class="text-xl text-neutral-400 max-w-md mb-12 leading-relaxed">
+                        Discover the next generation of performance and style. Engineered for the streets, born for the
+                        bold.
+                    </p>
+                    <div class="flex space-x-6">
+                        <button
+                            class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-10 py-5 rounded-full transition-all shadow-xl shadow-blue-500/20 group">
+                            SHOP COLLECTION
+                            <span class="inline-block transition-transform group-hover:translate-x-1 ml-2">→</span>
+                        </button>
+                        <button
+                            class="px-10 py-5 rounded-full border border-white/10 hover:bg-white/5 transition-all font-bold">
+                            EXPLORE
+                        </button>
+                    </div>
+                </div>
+
+                <div class="hero-image relative group">
+                    <div
+                        class="relative w-full aspect-square md:aspect-auto md:h-[600px] rounded-[40px] overflow-hidden bg-neutral-900 border border-white/5 rotate-3 transition-transform group-hover:rotate-0 duration-700">
+                        <!-- Product Image Placeholder -->
+                        <div id="heroSneakerImage"
+                            class="w-full h-full bg-gradient-to-br from-neutral-800 to-neutral-900 flex items-center justify-center">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=2070&auto=format&fit=crop"
+                                alt="Premium Sneaker"
+                                class="w-4/5 object-contain drop-shadow-[0_35px_35px_rgba(0,0,0,0.5)] -rotate-12 group-hover:rotate-0 transition-all duration-1000 ease-out scale-110">
+                        </div>
+                    </div>
+                    <!-- Small Floating Card -->
+                    <div
+                        class="absolute -bottom-10 -left-10 bg-[#111] p-6 rounded-3xl border border-white/5 shadow-2xl floating-card opacity-0">
+                        <p class="text-[10px] text-blue-500 font-bold uppercase tracking-widest mb-1">New Release</p>
+                        <p class="text-xl font-bold">AIR MAX <span class="text-neutral-500">Z-1</span></p>
+                        <p class="text-neutral-400 text-sm">$199.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section id="featured" class="py-32 px-8 bg-[#0a0a0a]">
+            <div class="container mx-auto">
+                <div class="flex justify-between items-end mb-20">
+                    <div>
+                        <p class="text-blue-500 font-bold uppercase tracking-[0.3em] mb-4 text-xs">The Lineup</p>
+                        <h2 class="text-5xl font-bold tracking-tighter">FEATURED DROPS</h2>
+                    </div>
+                    <a href="#" class="text-neutral-500 hover:text-white transition-colors flex items-center group">
+                        VIEW ALL <span class="ml-2 group-hover:translate-x-1 transition-transform">→</span>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10" id="productGrid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card group relative">
+                        <div
+                            class="relative aspect-[4/5] rounded-[32px] overflow-hidden bg-[#111] border border-white/5 mb-6 group-hover:border-blue-500/30 transition-all duration-500">
+                            <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?q=80&w=2012&auto=format&fit=crop"
+                                alt="Sneaker"
+                                class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-8 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-gradient-to-t from-black/80 to-transparent">
+                                <button
+                                    class="w-full bg-white text-black font-bold py-4 rounded-2xl hover:bg-blue-500 hover:text-white transition-colors">
+                                    QUICK ADD
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-2xl font-bold">VaporMax Stealth</h3>
+                                <p class="text-neutral-500">Lifestyle / Midnight Blue</p>
+                            </div>
+                            <p class="text-xl font-bold text-blue-500">$240</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="product-card group relative">
+                        <div
+                            class="relative aspect-[4/5] rounded-[32px] overflow-hidden bg-[#111] border border-white/5 mb-6 group-hover:border-blue-500/30 transition-all duration-500">
+                            <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=1974&auto=format&fit=crop"
+                                alt="Sneaker"
+                                class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-8 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-gradient-to-t from-black/80 to-transparent">
+                                <button
+                                    class="w-full bg-white text-black font-bold py-4 rounded-2xl hover:bg-blue-500 hover:text-white transition-colors">
+                                    QUICK ADD
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-2xl font-bold">Retro Nebula</h3>
+                                <p class="text-neutral-500">Heritage / Galactic Violet</p>
+                            </div>
+                            <p class="text-xl font-bold text-blue-500">$185</p>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="product-card group relative">
+                        <div
+                            class="relative aspect-[4/5] rounded-[32px] overflow-hidden bg-[#111] border border-white/5 mb-6 group-hover:border-blue-500/30 transition-all duration-500">
+                            <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=1964&auto=format&fit=crop"
+                                alt="Sneaker"
+                                class="w-full h-full object-cover grayscale-[0.2] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700">
+                            <div
+                                class="absolute inset-x-0 bottom-0 p-8 translate-y-full group-hover:translate-y-0 transition-transform duration-500 bg-gradient-to-t from-black/80 to-transparent">
+                                <button
+                                    class="w-full bg-white text-black font-bold py-4 rounded-2xl hover:bg-blue-500 hover:text-white transition-colors">
+                                    QUICK ADD
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-2xl font-bold">Zonetic Lime</h3>
+                                <p class="text-neutral-500">Performance / Neon Green</p>
+                            </div>
+                            <p class="text-xl font-bold text-blue-500">$160</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-40 px-8 relative overflow-hidden">
+            <div class="absolute inset-0 bg-blue-600/5"></div>
+            <div class="container mx-auto text-center relative z-10">
+                <h2 class="text-6xl md:text-8xl font-bold tracking-tighter mb-10">BE THE FIRST TO <br> KNOW.</h2>
+                <p class="text-neutral-400 mb-12 max-w-xl mx-auto text-lg leading-relaxed">
+                    Join our exclusive community and get early access to limited drops, collab news, and curated street
+                    style.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-4">
+                    <input type="email" placeholder="ENTER YOUR EMAIL"
+                        class="bg-white/5 border border-white/10 px-8 py-5 rounded-full w-full md:w-96 focus:outline-none focus:border-blue-500 focus:bg-white/10 transition-all text-sm font-bold tracking-widest uppercase">
+                    <button
+                        class="bg-white text-black font-bold px-10 py-5 rounded-full hover:bg-blue-500 hover:text-white transition-all w-full md:w-auto">
+                        SUBSCRIBE
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-20 px-8 border-t border-white/5 bg-black">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-3xl font-bold tracking-tighter mb-8">SNEAKER <span class="text-blue-500">STREET</span>
+                </div>
+                <p class="text-neutral-500 max-w-xs leading-relaxed">
+                    Setting the standard for premium footwear since 2026. Designed for those who never stop moving.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm tracking-widest uppercase mb-6">Explore</h4>
+                <ul class="space-y-4 text-neutral-400">
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">Men's Collection</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">Women's Collection</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">New Arrivals</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">Sustainability</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-sm tracking-widest uppercase mb-6">Support</h4>
+                <ul class="space-y-4 text-neutral-400">
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">Order Tracking</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">Shipping Policy</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">Returns & Exchanges</a></li>
+                    <li><a href="#" class="hover:text-blue-500 transition-colors">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div
+            class="container mx-auto mt-20 pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs text-neutral-600 font-medium tracking-widest">
+            <p>© 2026 SNEAKER STREET. ALL RIGHTS RESERVED.</p>
+            <div class="flex space-x-8 mt-6 md:mt-0">
+                <a href="#" class="hover:text-white transition-colors uppercase">Privacy</a>
+                <a href="#" class="hover:text-white transition-colors uppercase">Terms</a>
+                <a href="#" class="hover:text-white transition-colors uppercase">Accessibility</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP & Plugins -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+/* Custom Styles for Sneaker Street */
+
+:root {
+    --bg-color: #0a0a0a;
+    --accent-blue: #3b82f6;
+}
+
+body {
+    background-color: var(--bg-color);
+    cursor: default;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #222;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #333;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Product Card Hover Effect */
+.product-card {
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Text Outline Effect */
+.text-outline {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+    color: transparent;
+    transition: -webkit-text-stroke 0.3s ease;
+}
+
+.text-outline:hover {
+    -webkit-text-stroke: 1px var(--accent-blue);
+}
+
+/* Floating Animation */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.floating-card {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Section Transitions */
+section {
+    position: relative;
+    z-index: 1;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(to right, #fff, #3b82f6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

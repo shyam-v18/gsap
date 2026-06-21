@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+html,body{
+    background: radial-gradient(rgb(0, 0, 0),rgb(37, 35, 35));
+    background-attachment: fixed;
+
+}
+.red{
+    margin: 20px 10px;
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+    background: linear-gradient(to right,rgb(241, 4, 4),rgb(230, 126, 126));
+}
+.green{
+    margin: 20px 10px;
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+    background: linear-gradient(to right,rgb(134, 249, 3),rgb(137, 212, 94));
+}
+.blue{
+    margin: 20px 10px;
+    height: 200px;
+    width: 200px;
+    border-radius: 30px;
+    background: linear-gradient(to right,rgb(1, 88, 248),rgb(141, 151, 229));
+}
+
